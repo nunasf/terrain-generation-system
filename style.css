@@ -1,0 +1,4 @@
+/* Sets the margin and padding of the body element to 0 */
+body { margin: 0; padding: 0 }
+/* Sets the display property of the canvas element to block */
+canvas { display: block; }
